@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://github.com/MrNine-Jiu/yunagizaka/releases/tag/v1.0.0">
     <picture>
-      <source media="(max-width: 600px)" srcset="docs/media/cover-mobile.jpg">
-      <img src="docs/media/cover.jpg" width="100%" alt="夕凪坂，夏日站台。夕阳下列车停在 4 号站台，雨棚下有三花猫汽水机、站钟和橘色长椅。点击进入影片与工程下载页。">
+      <source media="(max-width: 600px)" srcset="docs/media/wind-bell.jpg">
+      <img src="docs/media/platform-dusk.jpg" width="100%" alt="夕凪坂站的傍晚，从站台望向落日下的潮音唱片店。点击进入影片与工程下载页。">
     </picture>
   </a>
 </p>
