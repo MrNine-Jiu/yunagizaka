@@ -1,0 +1,22 @@
+# Blender, render outputs and Python environments
+*.blend[0-9]*
+*.blend@
+*.exr
+/渲染帧/
+/.tests/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep working references and archives local
+/参考帧/
+/版本留存/
+/成片/剧照/
+/成片/*4K.mp4
+/试映/*.mp4
+/制作/kiosk/_proof*
